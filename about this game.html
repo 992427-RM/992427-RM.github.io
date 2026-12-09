@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About This Game | Game Showcase</title>
+    <link rel="stylesheet" href="main.css">
+  </head>
+  <body class="about-game-page-body">
+    <p id="search-status" role="status" aria-live="polite" hidden>No games found.</p>
+    <main class="about-game-page" id="rocket-league-details" hidden>
+      <h2 class="about-game-title">About this game</h2>
+      <div class="about-game-layout">
+        <section class="about-game-information" aria-label="Rocket League information">
+          <img
+            class="about-game-image"
+            src="rocket-league-gallery.png"
+            alt="Rocket-powered cars compete to hit a ball in Rocket League"
+          >
+          <p class="about-game-description">
+            Rocket League is a fast-paced sports game that mixes football with rocket-powered
+            cars. Drive, jump, and boost through an arena to hit a giant ball into the opposing
+            goal.
+          </p>
+          <h3 class="about-game-facts-title">Quick facts</h3>
+          <ul class="about-game-facts">
+            <li>
+              <strong>Developer:</strong> Psyonix; first released in 2015 and free-to-play since
+              2020.
+            </li>
+            <li>
+              <strong>Ways to play:</strong> 1v1, 2v2, and 3v3 matches, plus extra modes like Hoops
+              and Rumble.
+            </li>
+            <li>
+              <strong>Match length:</strong> Standard matches last five minutes, with sudden-death
+              overtime if tied.
+            </li>
+            <li>
+              <strong>Car customisation:</strong> Change the look of your car with items such as
+              decals, wheels, and goal explosions.
+            </li>
+          </ul>
+        </section>
+        <div class="about-game-aside">
+          <a
+            class="game-trailer"
+            href="https://www.youtube.com/watch?v=TiPNqKDtDXQ"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Play the Rocket League trailer on YouTube (opens in a new tab)"
+          >
+            <img
+              src="https://img.youtube.com/vi/TiPNqKDtDXQ/maxresdefault.jpg"
+              alt=""
+              loading="lazy"
+              decoding="async"
+            >
+            <span class="game-trailer-play" aria-hidden="true"></span>
+          </a>
+          <a class="gameplay-showcase-link" href="Gameplay.html">Gameplay showcase</a>
+        </div>
+      </div>
+    </main>
+    <main class="about-game-fallback" id="game-details-fallback" hidden>
+      <h2 class="about-game-title">About this game</h2>
+      <p>Choose a game from the <a href="Gallery.html">gallery</a> to see its details.</p>
+    </main>
+    <script src="page-shell.js" defer></script>
+    <script src="app.js" defer></script>
+    <script src="about-this-game.js" defer></script>
+  </body>
+</html>

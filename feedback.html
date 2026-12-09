@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback | Game Showcase</title>
+    <link rel="stylesheet" href="main.css">
+  </head>
+  <body class="feedback-page-body">
+    <p id="search-status" role="status" aria-live="polite" hidden>No games found.</p>
+    <main class="feedback-page">
+      <h2 class="feedback-title">Feedback</h2>
+      <section class="feedback-form-panel" aria-labelledby="feedback-form-heading">
+        <h3 id="feedback-form-heading" class="feedback-section-title">Leave a review</h3>
+        <form id="feedback-form">
+          <div class="feedback-form-grid">
+            <div class="feedback-user-rating">
+              <div class="feedback-field">
+                <label for="feedback-username">Your username</label>
+                <input
+                  class="feedback-input"
+                  id="feedback-username"
+                  name="username"
+                  type="text"
+                  maxlength="30"
+                  autocomplete="nickname"
+                  placeholder="Enter a username"
+                  required
+                >
+              </div>
+              <fieldset class="feedback-rating">
+                <legend>Rate the website</legend>
+                <p class="feedback-rating-hint" id="feedback-rating-hint">Choose from one to five stars.</p>
+                <div class="star-rating" aria-describedby="feedback-rating-hint">
+                  <input id="feedback-rating-5" name="rating" type="radio" value="5" required>
+                  <label for="feedback-rating-5" aria-label="5 stars"><span aria-hidden="true">&#9733;</span></label>
+                  <input id="feedback-rating-4" name="rating" type="radio" value="4">
+                  <label for="feedback-rating-4" aria-label="4 stars"><span aria-hidden="true">&#9733;</span></label>
+                  <input id="feedback-rating-3" name="rating" type="radio" value="3">
+                  <label for="feedback-rating-3" aria-label="3 stars"><span aria-hidden="true">&#9733;</span></label>
+                  <input id="feedback-rating-2" name="rating" type="radio" value="2">
+                  <label for="feedback-rating-2" aria-label="2 stars"><span aria-hidden="true">&#9733;</span></label>
+                  <input id="feedback-rating-1" name="rating" type="radio" value="1">
+                  <label for="feedback-rating-1" aria-label="1 star"><span aria-hidden="true">&#9733;</span></label>
+                </div>
+              </fieldset>
+            </div>
+            <div class="feedback-field feedback-review-field">
+              <label for="feedback-review">Write your review</label>
+              <textarea
+                class="feedback-textarea"
+                id="feedback-review"
+                name="review"
+                maxlength="1000"
+                placeholder="Tell us what you think about the website..."
+                required
+              ></textarea>
+            </div>
+          </div>
+          <button class="feedback-submit" type="submit">Submit review</button>
+        </form>
+        <p class="feedback-status" id="feedback-status" role="status" aria-live="polite"></p>
+      </section>
+      <section class="feedback-reviews" aria-labelledby="feedback-reviews-heading">
+        <h3 class="feedback-section-title" id="feedback-reviews-heading">Community reviews</h3>
+        <p class="feedback-empty" id="feedback-empty">No reviews yet. Be the first to share one!</p>
+        <div class="feedback-list" id="feedback-list"></div>
+      </section>
+    </main>
+    <script src="page-shell.js" defer></script>
+    <script src="app.js" defer></script>
+    <script src="feedback.js" defer></script>
+  </body>
+</html>

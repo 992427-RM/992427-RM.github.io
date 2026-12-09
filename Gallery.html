@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Game Showcase</title>
+    <link rel="stylesheet" href="main.css">
+  </head>
+  <body class="gallery-page-body">
+    <p id="search-status" role="status" aria-live="polite" hidden>No games found.</p>
+    <main class="gallery-page">
+      <h2 class="gallery-title">The gallery</h2>
+      <section class="gallery-grid" aria-label="Game gallery">
+        <article class="gallery-card list" data-game-name="Nintendo Nintendo Switch Super Mario">
+          <h3 class="gallery-category gallery-category-nintendo">Nintendo Switch</h3>
+          <a class="gallery-image-link" href="about%20this%20game.html" aria-label="Super Mario game details">
+            <img class="gallery-image" src="mario-gallery.png" alt="Mario and Luigi in a colorful platform game">
+          </a>
+          <a class="gallery-details" href="about%20this%20game.html">Game details</a>
+        </article>
+        <article class="gallery-card list" data-game-name="PlayStation Gran Turismo 7 grantturismo">
+          <h3 class="gallery-category gallery-category-playstation">PlayStation</h3>
+          <a class="gallery-image-link" href="about%20this%20game.html" aria-label="Gran Turismo 7 game details">
+            <img class="gallery-image" src="gran-turismo-gallery.png" alt="Gran Turismo 7 racing game cover">
+          </a>
+          <a class="gallery-details" href="about%20this%20game.html">Game details</a>
+        </article>
+        <article class="gallery-card list" data-game-name="Xbox Halo Infinite">
+          <h3 class="gallery-category gallery-category-xbox">XBOX</h3>
+          <a class="gallery-image-link" href="about%20this%20game.html" aria-label="Halo Infinite game details">
+            <img class="gallery-image" src="halo-infinite-gallery.png" alt="Halo Infinite game cover">
+          </a>
+          <a class="gallery-details" href="about%20this%20game.html">Game details</a>
+        </article>
+        <article class="gallery-card rocket-league-card list" data-game-name="Rocket League">
+          <h3 class="gallery-category gallery-category-all">ALL</h3>
+          <a class="gallery-image-link" href="about%20this%20game.html?game=rocket-league" aria-label="Rocket League game details">
+            <img class="gallery-image" src="rocket-league-gallery.png" alt="Rocket League cars racing toward a ball">
+          </a>
+          <a class="gallery-details" href="about%20this%20game.html?game=rocket-league">Game details</a>
+        </article>
+        <article class="gallery-card list" data-game-name="Minecraft">
+          <h3 class="gallery-category gallery-category-all">ALL</h3>
+          <a class="gallery-image-link" href="about%20this%20game.html" aria-label="Minecraft game details">
+            <img class="gallery-image" src="minecraft-gallery.png" alt="Minecraft characters on a blocky landscape">
+          </a>
+          <a class="gallery-details" href="about%20this%20game.html">Game details</a>
+        </article>
+        <article class="gallery-card list" data-game-name="PUBG Battlegrounds">
+          <h3 class="gallery-category gallery-category-all">ALL</h3>
+          <a class="gallery-image-link" href="about%20this%20game.html" aria-label="PUBG Battlegrounds game details">
+            <img class="gallery-image" src="pubg-gallery.png" alt="PUBG Battlegrounds soldiers on a battlefield">
+          </a>
+          <a class="gallery-details" href="about%20this%20game.html">Game details</a>
+        </article>
+      </section>
+    </main>
+    <script src="page-shell.js" defer></script>
+    <script src="app.js" defer></script>
+  </body>
+</html>

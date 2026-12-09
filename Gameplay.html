@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gameplay | Game Showcase</title>
+    <link rel="stylesheet" href="main.css">
+  </head>
+  <body class="gameplay-page-body">
+    <p id="search-status" role="status" aria-live="polite" hidden>No games found.</p>
+    <main class="gameplay-page">
+      <h2 class="gameplay-title">Gameplay</h2>
+      <div class="gameplay-layout">
+        <section class="gameplay-feature" aria-label="Rocket League gameplay">
+          <img
+            class="gameplay-image"
+            src="gameplay-rocket-league.png"
+            alt="Rocket League match with blue and orange cars playing around the ball"
+          >
+          <p class="gameplay-description">
+            Rocket League combines football with rocket-powered cars. Two teams race around an
+            arena, using speed, jumps, and boosts to hit a giant ball into the other team's goal.
+          </p>
+          <h3 class="gameplay-section-title">How a match works</h3>
+          <p class="gameplay-description">
+            Standard matches are five minutes long. Players work together to attack, pass, and
+            defend; if the score is tied at the end, the game continues into sudden-death overtime.
+          </p>
+          <h3 class="gameplay-section-title">Key mechanics</h3>
+          <ul class="gameplay-list">
+            <li><strong>Boost:</strong> Drive over boost pads to refill your meter, then use it to accelerate or take off.</li>
+            <li><strong>Jump and dodge:</strong> Jump and flip your car to reach the ball, shoot, or make a save.</li>
+            <li><strong>Aerial control:</strong> Combine jumping and boosting to meet the ball in the air.</li>
+            <li><strong>Teamwork:</strong> Rotate between attacking, supporting teammates, and defending your goal.</li>
+          </ul>
+        </section>
+        <aside class="gameplay-video-panel" aria-label="Rocket League gameplay video">
+          <a
+            class="game-trailer gameplay-trailer"
+            href="https://youtu.be/34Q7fbXAO6k?si=-WYpE6C9GFl1HZvs"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Watch Rocket League gameplay and tutorial on YouTube (opens in a new tab)"
+          >
+            <img
+              src="https://img.youtube.com/vi/34Q7fbXAO6k/maxresdefault.jpg"
+              alt="Rocket League gameplay and tutorial video thumbnail"
+              loading="lazy"
+              decoding="async"
+            >
+            <span class="game-trailer-play" aria-hidden="true"></span>
+          </a>
+          <p class="gameplay-video-caption">Gameplay video and tutorial</p>
+          <a class="gameplay-cars-link" href="characters(cars).html">Characters: Cars</a>
+        </aside>
+      </div>
+    </main>
+    <script src="page-shell.js" defer></script>
+    <script src="app.js" defer></script>
+  </body>
+</html>
